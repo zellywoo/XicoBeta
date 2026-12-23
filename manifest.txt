@@ -1,6 +1,6 @@
 # XICO payload update manifest. Loader checks this file at launch;
 # hashes must match the payload files exactly.
-CLIENT_SHA256=E0C54137CCDAA41CE4660AF1F06090B52CD2D6656C1FAA0B472B950C7DCA311A
+CLIENT_SHA256=F14B9ADC3135D2DF2507E9D8F3828711433953C990246F68A28B3930AD8A3BB7
 CLIENT_URL=https://raw.githubusercontent.com/zellywoo/XicoBeta/main/payload/RobRun.exe
 MAPPER_SHA256=75E0BF0214FBC8BC683415CB9151799039CB4821E247939E045943A04C9D65C6
 MAPPER_URL=https://raw.githubusercontent.com/zellywoo/XicoBeta/main/payload/RobRunMapper.exe
